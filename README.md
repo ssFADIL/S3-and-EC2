@@ -54,19 +54,17 @@ Go to EC2 Instances. Select your instance → Instance State → Terminate.
 # Output:
 
 # Creating S3 Bucket:
-<img width="1885" height="896" alt="Screenshot 2026-09-04 162553" src="https://github.com/user-attachments/assets/27aa26a6-bfc6-4837-9161-89087343b5be" />
+<img width="1010" height="486" alt="Screenshot 2026-12-03 135802" src="https://github.com/user-attachments/assets/aabecf0d-88d2-442c-bdb2-ffa0b1e8ba50" />
 
-# Uploading Files in Bucket:
-<img width="1878" height="889" alt="Screenshot 2026-09-04 162446" src="https://github.com/user-attachments/assets/d6964234-52b3-404c-b59e-3130225a7cdd" />
+
 
 # Launching EC2 Instance:
-<img width="1903" height="895" alt="Screenshot 2026-09-04 163145" src="https://github.com/user-attachments/assets/3364b42c-a61c-467f-9ccc-e9da354f18ac" />
+<img width="1035" height="469" alt="Screenshot 2026-12-03 135211" src="https://github.com/user-attachments/assets/b2421ae1-c2c5-4371-b374-813108e4ac6a" />
+
 
 # Connecting Instance:
-<img width="910" height="363" alt="Screenshot 2026-09-04 163426" src="https://github.com/user-attachments/assets/ebf4b26b-f9f6-44e5-9ef6-8b2464e8e037" />
+<img width="1039" height="401" alt="Screenshot 2026-12-03 135304" src="https://github.com/user-attachments/assets/0b0e0b8d-e926-48c6-bbb0-e1c2ec30e1d6" />
 
-# Stopping the Instance:
-<img width="1901" height="852" alt="Screenshot 2026-09-04 163512" src="https://github.com/user-attachments/assets/20268a9c-7880-4e0f-b407-775b2d598da3" />
 
 # RESULT:
 Thus, a Simple Storage Service (S3) and EC2 (Elastic Compute Cloud) - instance has been successfully created and launched in AWS
